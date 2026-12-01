@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <style>
+    .serif { font-family: Fraunces, 'Iowan Old Style', Georgia, 'Times New Roman', serif; }
+    .mono  { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 2px; }
+    .contour { fill: none; stroke: #3a5461; stroke-width: 1; stroke-dasharray: 6 5; animation: drift 18s linear infinite; }
+    .contour.b { stroke: #1c2e3a; stroke-width: 1.4; animation-duration: 26s; animation-direction: reverse; }
+    .route { fill: none; stroke: #d95fa0; stroke-width: 1.6; stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 4s ease-out forwards; }
+    .fade { opacity: 0; animation: fade 1.2s ease-out forwards; }
+    .d1 { animation-delay: .3s; } .d2 { animation-delay: .9s; } .d3 { animation-delay: 1.5s; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 760px 70px; }
+    @keyframes drift { to { stroke-dashoffset: -220; } }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes fade  { to { opacity: 1; } }
+    @keyframes pulse { 0%,100% { opacity: .25; transform: scale(1); } 50% { opacity: .9; transform: scale(1.6); } }
+  </style>
+  <rect width="900" height="260" rx="14" fill="#101b23"/>
+  <rect x="10" y="10" width="880" height="240" rx="8" fill="none" stroke="#3a5461" stroke-width="1"/>
+
+  <!-- contour lines -->
+  <path class="contour b" d="M-20 210 C 140 170, 260 240, 420 200 S 700 150, 920 190"/>
+  <path class="contour"   d="M-20 230 C 160 190, 300 255, 460 220 S 720 175, 920 215"/>
+  <path class="contour b" d="M560 -10 C 620 40, 700 30, 760 70 S 860 120, 920 90"/>
+  <path class="contour"   d="M590 -10 C 640 30, 720 20, 780 60 S 870 100, 920 70"/>
+  <circle cx="760" cy="70" r="46" fill="none" stroke="#1c2e3a" stroke-width="1.2"/>
+  <circle cx="760" cy="70" r="28" fill="none" stroke="#3a5461" stroke-width="1"/>
+
+  <!-- route -->
+  <path class="route" d="M120 205 C 260 180, 380 230, 520 160 S 690 110, 760 70"/>
+  <circle cx="120" cy="205" r="3.5" fill="#d95fa0" class="fade d1"/>
+  <circle class="pulse" cx="760" cy="70" r="7" fill="#d95fa0"/>
+  <circle cx="760" cy="70" r="3.5" fill="#e8e3d5"/>
+
+  <text x="48" y="58"  class="mono fade" font-size="12" fill="#7fb4c7">PLATE I · AN ENGINEER'S ATLAS</text>
+  <text x="44" y="128" class="serif fade d1" font-size="64" fill="#e8e3d5">Vidit Naik</text>
+  <text x="48" y="164" class="serif fade d2" font-size="20" font-style="italic" fill="#8fbf9f">systems shipped · graphs drawn · models tamed</text>
+  <text x="852" y="232" class="mono fade d3" font-size="11" fill="#3a5461" text-anchor="end">FORWARD DEPLOYED ENGINEER · CHECKSUM AI</text>
+</svg>
