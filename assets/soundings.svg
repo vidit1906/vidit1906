@@ -3,17 +3,17 @@
 <rect width="900" height="300" rx="14" fill="#101b23"/>
 <rect x="10" y="10" width="880" height="280" rx="8" fill="none" stroke="#3a5461"/>
 <text x="40" y="48" class="m" font-size="12" fill="#7fb4c7">SOUNDINGS</text>
-<text x="860" y="48" class="m" font-size="10" fill="#3a5461" text-anchor="end">TAKEN 01 Dec 2026 · LAST 12 MONTHS</text>
+<text x="860" y="48" class="m" font-size="10" fill="#3a5461" text-anchor="end">TAKEN 02 Dec 2026 · LAST 12 MONTHS</text>
 <g class="f" style="animation-delay:0.00s"><text x="40" y="105" class="s" font-size="38" fill="#e8e3d5">1</text><text x="40" y="127" class="m" font-size="9.5" fill="#8fbf9f">CONTRIBUTIONS</text></g>
 <g class="f" style="animation-delay:0.12s"><text x="190" y="105" class="s" font-size="38" fill="#e8e3d5">1</text><text x="190" y="127" class="m" font-size="9.5" fill="#8fbf9f">COMMITS</text></g>
 <g class="f" style="animation-delay:0.24s"><text x="340" y="105" class="s" font-size="38" fill="#e8e3d5">1d</text><text x="340" y="127" class="m" font-size="9.5" fill="#8fbf9f">STREAK</text></g>
 <g class="f" style="animation-delay:0.36s"><text x="40" y="190" class="s" font-size="38" fill="#e8e3d5">1d</text><text x="40" y="212" class="m" font-size="9.5" fill="#8fbf9f">BEST STREAK</text></g>
-<g class="f" style="animation-delay:0.48s"><text x="190" y="190" class="s" font-size="38" fill="#e8e3d5">10</text><text x="190" y="212" class="m" font-size="9.5" fill="#8fbf9f">REPOS</text></g>
-<g class="f" style="animation-delay:0.60s"><text x="340" y="190" class="s" font-size="38" fill="#e8e3d5">3</text><text x="340" y="212" class="m" font-size="9.5" fill="#8fbf9f">STARS</text></g>
+<g class="f" style="animation-delay:0.48s"><text x="190" y="190" class="s" font-size="38" fill="#e8e3d5">9</text><text x="190" y="212" class="m" font-size="9.5" fill="#8fbf9f">REPOS</text></g>
+<g class="f" style="animation-delay:0.60s"><text x="340" y="190" class="s" font-size="38" fill="#e8e3d5">1</text><text x="340" y="212" class="m" font-size="9.5" fill="#8fbf9f">STARS</text></g>
 <line x1="490" y1="72" x2="490" y2="260" stroke="#1c2e3a" stroke-width="1.4"/>
 <text x="520" y="80" class="m" font-size="10" fill="#7fb4c7">INSTRUMENTS BY VOLUME</text>
-<text x="520" y="108" class="m" font-size="11" fill="#e8e3d5">Python</text><text x="860" y="108" class="m" font-size="10" fill="#3a5461" text-anchor="end">74%</text><rect x="520" y="114" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.3s" x="520" y="114" width="251.6" height="4" rx="2" fill="#3572A5"/>
-<text x="520" y="136" class="m" font-size="11" fill="#e8e3d5">JavaScript</text><text x="860" y="136" class="m" font-size="10" fill="#3a5461" text-anchor="end">18%</text><rect x="520" y="142" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.4s" x="520" y="142" width="59.8" height="4" rx="2" fill="#f1e05a"/>
-<text x="520" y="164" class="m" font-size="11" fill="#e8e3d5">TypeScript</text><text x="860" y="164" class="m" font-size="10" fill="#3a5461" text-anchor="end">8%</text><rect x="520" y="170" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.5s" x="520" y="170" width="27.7" height="4" rx="2" fill="#3178c6"/>
+<text x="520" y="108" class="m" font-size="11" fill="#e8e3d5">Python</text><text x="860" y="108" class="m" font-size="10" fill="#3a5461" text-anchor="end">49%</text><rect x="520" y="114" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.3s" x="520" y="114" width="168.2" height="4" rx="2" fill="#3572A5"/>
+<text x="520" y="136" class="m" font-size="11" fill="#e8e3d5">TypeScript</text><text x="860" y="136" class="m" font-size="10" fill="#3a5461" text-anchor="end">44%</text><rect x="520" y="142" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.4s" x="520" y="142" width="149.6" height="4" rx="2" fill="#3178c6"/>
+<text x="520" y="164" class="m" font-size="11" fill="#e8e3d5">JavaScript</text><text x="860" y="164" class="m" font-size="10" fill="#3a5461" text-anchor="end">6%</text><rect x="520" y="170" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.5s" x="520" y="170" width="21.4" height="4" rx="2" fill="#f1e05a"/>
 <text x="520" y="192" class="m" font-size="11" fill="#e8e3d5">Shell</text><text x="860" y="192" class="m" font-size="10" fill="#3a5461" text-anchor="end">0%</text><rect x="520" y="198" width="340" height="4" rx="2" fill="#1c2e3a"/><rect class="g" style="animation-delay:0.6s" x="520" y="198" width="3.0" height="4" rx="2" fill="#89e051"/>
 </svg>
