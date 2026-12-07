@@ -3,7 +3,7 @@
 <rect width="900" height="300" rx="14" fill="#101b23"/>
 <rect x="10" y="10" width="880" height="280" rx="8" fill="none" stroke="#3a5461"/>
 <text x="40" y="48" class="m" font-size="12" fill="#7fb4c7">SOUNDINGS</text>
-<text x="860" y="48" class="m" font-size="10" fill="#3a5461" text-anchor="end">TAKEN 06 Dec 2026 · LAST 12 MONTHS</text>
+<text x="860" y="48" class="m" font-size="10" fill="#3a5461" text-anchor="end">TAKEN 07 Dec 2026 · LAST 12 MONTHS</text>
 <g class="f" style="animation-delay:0.00s"><text x="40" y="105" class="s" font-size="38" fill="#e8e3d5">1</text><text x="40" y="127" class="m" font-size="9.5" fill="#8fbf9f">CONTRIBUTIONS</text></g>
 <g class="f" style="animation-delay:0.12s"><text x="190" y="105" class="s" font-size="38" fill="#e8e3d5">1</text><text x="190" y="127" class="m" font-size="9.5" fill="#8fbf9f">COMMITS</text></g>
 <g class="f" style="animation-delay:0.24s"><text x="340" y="105" class="s" font-size="38" fill="#e8e3d5">0d</text><text x="340" y="127" class="m" font-size="9.5" fill="#8fbf9f">STREAK</text></g>
