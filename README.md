@@ -110,7 +110,7 @@ Spatial regionalization on graphs, packaged as a Python module.<br/>
 
 <!--ACTIVITY:START-->
 - 📍 [**llmdronecontrol**](https://github.com/vidit1906/llmdronecontrol) `Python` · <sub>pushed 7d ago</sub>
-- 📍 [**portfolio**](https://github.com/vidit1906/portfolio) `TypeScript` · <sub>pushed 9d ago</sub>
+- 📍 [**portfolio**](https://github.com/vidit1906/portfolio) `TypeScript` · <sub>pushed 10d ago</sub>
 - 📍 [**ros_chatbot**](https://github.com/vidit1906/ros_chatbot) · <sub>pushed 12mo ago</sub>
 - 📍 [**spotify_mcp**](https://github.com/vidit1906/spotify_mcp) `Python` · <sub>pushed 14mo ago</sub>
 - 📍 [**cs205**](https://github.com/vidit1906/cs205) `Python` · <sub>pushed 24mo ago</sub>
